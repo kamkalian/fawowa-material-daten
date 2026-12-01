@@ -1,11 +1,11 @@
 {
   "id": 105,
-  "name_de": "Bosch Profile",
-  "name_en": "Bosch Profile",
+  "name_de": "Bosch Profile_2020",
+  "name_en": "Bosch Profile_2020",
   "kategorie": "staebe-leisten",
   "status": "entwurf",
   "erstellt_am": "2026-12-01 15:30:33",
-  "geaendert_am": "2026-12-01 15:32:50",
+  "geaendert_am": "2026-12-01 15:33:29",
   "werte": {
     "staerke": {
       "einheit": "mm"
