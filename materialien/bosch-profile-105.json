@@ -3,9 +3,11 @@
   "name_de": "Bosch Profile_2020",
   "name_en": "Bosch Profile_2020",
   "kategorie": "staebe-leisten",
-  "status": "entwurf",
+  "status": "veroeffentlicht",
+  "notiz_de": "Typ B Nut6",
+  "notiz_en": "Typ B Nut6",
   "erstellt_am": "2026-12-01 15:30:33",
-  "geaendert_am": "2026-12-01 15:33:29",
+  "geaendert_am": "2026-12-01 15:35:15",
   "werte": {
     "staerke": {
       "einheit": "mm"
