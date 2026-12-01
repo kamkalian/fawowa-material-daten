@@ -47,5 +47,12 @@
     "name_de": "Stäbe, Leisten und Sonstiges",
     "name_en": "Rods, strips and other",
     "icon": "ruler"
+  },
+  {
+    "id": 9,
+    "slug": "profile",
+    "name_de": "Profile",
+    "name_en": "Profile",
+    "icon": "circle"
   }
 ]
