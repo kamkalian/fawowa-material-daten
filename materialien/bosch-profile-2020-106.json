@@ -1,0 +1,29 @@
+{
+  "id": 106,
+  "name_de": "Bosch Profile_2020",
+  "name_en": "Bosch Profile_2020",
+  "kategorie": "profile",
+  "status": "entwurf",
+  "notiz_de": "Typ B Nut6",
+  "notiz_en": "Typ B Nut6",
+  "erstellt_am": "2026-12-01 15:37:11",
+  "geaendert_am": "2026-12-01 15:37:11",
+  "werte": {
+    "staerke": {
+      "einheit": "mm"
+    },
+    "gewicht_meter": {
+      "zahl": 0.4,
+      "einheit": "kg/m"
+    },
+    "profilemasse": {
+      "text": "20x20"
+    }
+  },
+  "links": [
+    {
+      "beschriftung": "Produktlink Amazon",
+      "url": "https://www.amazon.de/Ulber24-Aluprofil-Aluminium-Konstruktion-Stecksystem/dp/B0971VXPR2/ref=sr_1_4?c=ts&dib=eyJ2IjoiMSJ9.IEQKMDomOluy6cIyIGermkawv5ah76MVSPXcr2VrrFxIpcXrIIOpMOOnYe1R_EcHKlGDa_Bqc0kHfDYpj3CrOtHIdQPjYt0xg_2ksb3G-w9Edm0LXczJDD-s0dKnFPZY3KY2xpWVIJIwjFxNsts6Y-mn7gYFgVKJKLMJUWI1PpD6bEyhEzaLARdHKIypMM6rX1-vILK1v64XOi5okNoYLrdQp202z6baQpVCx8Tr7qJDGm0y1QUIxkf8ZBpCvn4UfZpdpURlVOWsYaW6hwvZ0pm1MmsDYakfsZn-k8Lgnp0._4heVhUgrmAnSCPKzHU5hRjIHLmpwLJFqtxTPIHhclA&dib_tag=se&keywords=Aluminiumkan%C3%A4le&qid=1796139444&s=industrial&sr=1-4&ts_id=10389303031&ufe=app_do%3Aamzn1.fos.c359441d-d00e-4a02-bf94-9f78dfe0e3f5"
+    }
+  ]
+}
