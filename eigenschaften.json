@@ -105,5 +105,13 @@
         "en": "PS (Polystyrol)"
       }
     ]
+  },
+  {
+    "id": 9,
+    "kurzwort": "profilemasse",
+    "name_de": "Profilmaße",
+    "typ": "text",
+    "standard_sichtbar": false,
+    "filterbar": true
   }
 ]
