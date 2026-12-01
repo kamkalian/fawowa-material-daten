@@ -9,6 +9,10 @@
   "werte": {
     "staerke": {
       "einheit": "mm"
+    },
+    "gewicht_meter": {
+      "zahl": 0.3,
+      "einheit": "kg/m"
     }
   },
   "links": []
