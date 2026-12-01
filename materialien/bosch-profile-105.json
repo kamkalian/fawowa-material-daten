@@ -5,10 +5,9 @@
   "kategorie": "staebe-leisten",
   "status": "entwurf",
   "erstellt_am": "2026-12-01 15:30:33",
-  "geaendert_am": "2026-12-01 15:30:33",
+  "geaendert_am": "2026-12-01 15:32:50",
   "werte": {
     "staerke": {
-      "zahl": 20,
       "einheit": "mm"
     }
   },
