@@ -13,6 +13,9 @@
     "gewicht_meter": {
       "zahl": 0.3,
       "einheit": "kg/m"
+    },
+    "profilemasse": {
+      "text": "20x20"
     }
   },
   "links": []
