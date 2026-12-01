@@ -6,6 +6,11 @@
   "status": "entwurf",
   "erstellt_am": "2026-12-01 15:30:33",
   "geaendert_am": "2026-12-01 15:30:33",
-  "werte": {},
+  "werte": {
+    "staerke": {
+      "zahl": 20,
+      "einheit": "mm"
+    }
+  },
   "links": []
 }
