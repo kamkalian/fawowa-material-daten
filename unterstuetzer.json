@@ -25,5 +25,15 @@
     ],
     "zustimmung_am": "2026-11-14 10:31:01",
     "zustimmung_art": "kofi-oeffentlich"
+  },
+  {
+    "id": 4,
+    "name": "Peter",
+    "abzeichen": [
+      "starthelfer",
+      "kaffee"
+    ],
+    "zustimmung_am": "2026-12-07 18:28:22",
+    "zustimmung_art": "manuell"
   }
 ]
